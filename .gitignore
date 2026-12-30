@@ -34,3 +34,6 @@ terraform.rc
 # SSH private keys
 *.pem
 *.key
+
+# Generated infrastructure plans
+/plans/
